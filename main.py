@@ -1,4 +1,4 @@
-"""Clean hourly Solana paper bot: dip-buying with a trend-regime switch.
+"""Clean hourly Solana paper bot: dip-buying with a trend-regime switch (coordinator revision pass, behaviour unchanged).
 
 Design (written for the Dec 22 clean hourly benchmark, 72 forward hourly
 bars, seven symbols, long-only, 25% max weight per symbol):
